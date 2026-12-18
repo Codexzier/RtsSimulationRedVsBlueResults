@@ -1,967 +1,27 @@
 [
  {
-  "nr": 55180,
-  "ende": "2026-12-17T23:04:44+00:00",
-  "sieger": "Blau",
-  "punkte_rot": 10,
-  "punkte_blau": 30,
-  "dauer_s": 61.4,
-  "verbleibend_rot": 0,
-  "verbleibend_blau": 6
- },
- {
-  "nr": 55179,
-  "ende": "2026-12-17T23:03:31+00:00",
-  "sieger": "Blau",
-  "punkte_rot": 5,
-  "punkte_blau": 30,
-  "dauer_s": 53.4,
-  "verbleibend_rot": 0,
-  "verbleibend_blau": 11
- },
- {
-  "nr": 55178,
-  "ende": "2026-12-17T23:02:25+00:00",
+  "nr": 55933,
+  "ende": "2026-12-18T23:03:38+00:00",
   "sieger": "Rot",
   "punkte_rot": 30,
-  "punkte_blau": 9,
-  "dauer_s": 86.7,
-  "verbleibend_rot": 7,
-  "verbleibend_blau": 0
- },
- {
-  "nr": 55177,
-  "ende": "2026-12-17T23:00:47+00:00",
-  "sieger": "Rot",
-  "punkte_rot": 30,
-  "punkte_blau": 15,
-  "dauer_s": 69.3,
-  "verbleibend_rot": 1,
-  "verbleibend_blau": 0
- },
- {
-  "nr": 55176,
-  "ende": "2026-12-17T22:59:25+00:00",
-  "sieger": "Blau",
-  "punkte_rot": 1,
-  "punkte_blau": 30,
-  "dauer_s": 55.3,
-  "verbleibend_rot": 0,
-  "verbleibend_blau": 11
- },
- {
-  "nr": 55175,
-  "ende": "2026-12-17T22:58:17+00:00",
-  "sieger": "Rot",
-  "punkte_rot": 30,
-  "punkte_blau": 11,
-  "dauer_s": 64.9,
-  "verbleibend_rot": 5,
-  "verbleibend_blau": 0
- },
- {
-  "nr": 55174,
-  "ende": "2026-12-17T22:57:00+00:00",
-  "sieger": "Rot",
-  "punkte_rot": 30,
-  "punkte_blau": 0,
-  "dauer_s": 48.8,
-  "verbleibend_rot": 12,
-  "verbleibend_blau": 0
- },
- {
-  "nr": 55173,
-  "ende": "2026-12-17T22:55:59+00:00",
-  "sieger": "Blau",
-  "punkte_rot": 2,
-  "punkte_blau": 30,
-  "dauer_s": 57.6,
-  "verbleibend_rot": 0,
-  "verbleibend_blau": 10
- },
- {
-  "nr": 55172,
-  "ende": "2026-12-17T22:54:49+00:00",
-  "sieger": "Blau",
-  "punkte_rot": 15,
-  "punkte_blau": 30,
-  "dauer_s": 327.1,
-  "verbleibend_rot": 0,
-  "verbleibend_blau": 1
- },
- {
-  "nr": 55171,
-  "ende": "2026-12-17T22:49:10+00:00",
-  "sieger": "Rot",
-  "punkte_rot": 30,
-  "punkte_blau": 8,
-  "dauer_s": 60.9,
-  "verbleibend_rot": 8,
-  "verbleibend_blau": 0
- },
- {
-  "nr": 55170,
-  "ende": "2026-12-17T22:47:57+00:00",
-  "sieger": "Blau",
-  "punkte_rot": 12,
-  "punkte_blau": 30,
-  "dauer_s": 73.3,
-  "verbleibend_rot": 0,
-  "verbleibend_blau": 4
- },
- {
-  "nr": 55169,
-  "ende": "2026-12-17T22:46:32+00:00",
-  "sieger": "Blau",
-  "punkte_rot": 15,
-  "punkte_blau": 30,
-  "dauer_s": 254.0,
-  "verbleibend_rot": 0,
-  "verbleibend_blau": 1
- },
- {
-  "nr": 55168,
-  "ende": "2026-12-17T22:42:06+00:00",
-  "sieger": "Rot",
-  "punkte_rot": 30,
-  "punkte_blau": 13,
-  "dauer_s": 64.3,
-  "verbleibend_rot": 3,
-  "verbleibend_blau": 0
- },
- {
-  "nr": 55167,
-  "ende": "2026-12-17T22:40:47+00:00",
-  "sieger": "Rot",
-  "punkte_rot": 30,
-  "punkte_blau": 10,
-  "dauer_s": 62.4,
-  "verbleibend_rot": 6,
-  "verbleibend_blau": 0
- },
- {
-  "nr": 55166,
-  "ende": "2026-12-17T22:39:32+00:00",
-  "sieger": "Rot",
-  "punkte_rot": 30,
-  "punkte_blau": 13,
-  "dauer_s": 70.3,
-  "verbleibend_rot": 3,
-  "verbleibend_blau": 0
- },
- {
-  "nr": 55165,
-  "ende": "2026-12-17T22:38:10+00:00",
-  "sieger": "Rot",
-  "punkte_rot": 30,
-  "punkte_blau": 12,
-  "dauer_s": 73.4,
-  "verbleibend_rot": 4,
-  "verbleibend_blau": 0
- },
- {
-  "nr": 55164,
-  "ende": "2026-12-17T22:36:44+00:00",
-  "sieger": "Rot",
-  "punkte_rot": 30,
-  "punkte_blau": 0,
+  "punkte_blau": 19,
   "dauer_s": 57.8,
-  "verbleibend_rot": 12,
-  "verbleibend_blau": 0
- },
- {
-  "nr": 55163,
-  "ende": "2026-12-17T22:35:34+00:00",
-  "sieger": "Rot",
-  "punkte_rot": 30,
-  "punkte_blau": 12,
-  "dauer_s": 64.7,
-  "verbleibend_rot": 4,
-  "verbleibend_blau": 0
- },
- {
-  "nr": 55162,
-  "ende": "2026-12-17T22:34:18+00:00",
-  "sieger": "Rot",
-  "punkte_rot": 30,
-  "punkte_blau": 0,
-  "dauer_s": 41.5,
-  "verbleibend_rot": 12,
-  "verbleibend_blau": 0
- },
- {
-  "nr": 55161,
-  "ende": "2026-12-17T22:33:24+00:00",
-  "sieger": "Rot",
-  "punkte_rot": 30,
-  "punkte_blau": 6,
-  "dauer_s": 51.1,
-  "verbleibend_rot": 10,
-  "verbleibend_blau": 0
- },
- {
-  "nr": 55160,
-  "ende": "2026-12-17T22:32:20+00:00",
-  "sieger": "Blau",
-  "punkte_rot": 5,
-  "punkte_blau": 30,
-  "dauer_s": 52.4,
-  "verbleibend_rot": 0,
-  "verbleibend_blau": 11
- },
- {
-  "nr": 55159,
-  "ende": "2026-12-17T22:31:16+00:00",
-  "sieger": "Blau",
-  "punkte_rot": 13,
-  "punkte_blau": 30,
-  "dauer_s": 75.2,
-  "verbleibend_rot": 0,
-  "verbleibend_blau": 3
- },
- {
-  "nr": 55158,
-  "ende": "2026-12-17T22:29:49+00:00",
-  "sieger": "Blau",
-  "punkte_rot": 0,
-  "punkte_blau": 30,
-  "dauer_s": 45.9,
-  "verbleibend_rot": 0,
-  "verbleibend_blau": 12
- },
- {
-  "nr": 55157,
-  "ende": "2026-12-17T22:28:51+00:00",
-  "sieger": "Rot",
-  "punkte_rot": 30,
-  "punkte_blau": 14,
-  "dauer_s": 85.2,
-  "verbleibend_rot": 2,
-  "verbleibend_blau": 0
- },
- {
-  "nr": 55156,
-  "ende": "2026-12-17T22:27:13+00:00",
-  "sieger": "Rot",
-  "punkte_rot": 30,
-  "punkte_blau": 15,
-  "dauer_s": 88.9,
-  "verbleibend_rot": 1,
-  "verbleibend_blau": 0
- },
- {
-  "nr": 55155,
-  "ende": "2026-12-17T22:25:32+00:00",
-  "sieger": "Blau",
-  "punkte_rot": 11,
-  "punkte_blau": 30,
-  "dauer_s": 69.1,
-  "verbleibend_rot": 0,
-  "verbleibend_blau": 5
- },
- {
-  "nr": 55154,
-  "ende": "2026-12-17T22:24:10+00:00",
-  "sieger": "Rot",
-  "punkte_rot": 30,
-  "punkte_blau": 15,
-  "dauer_s": 296.5,
-  "verbleibend_rot": 1,
-  "verbleibend_blau": 0
- },
- {
-  "nr": 55153,
-  "ende": "2026-12-17T22:19:01+00:00",
-  "sieger": "Rot",
-  "punkte_rot": 30,
-  "punkte_blau": 15,
-  "dauer_s": 354.0,
-  "verbleibend_rot": 1,
-  "verbleibend_blau": 0
- },
- {
-  "nr": 55152,
-  "ende": "2026-12-17T22:12:55+00:00",
-  "sieger": "Rot",
-  "punkte_rot": 30,
-  "punkte_blau": 10,
-  "dauer_s": 152.8,
-  "verbleibend_rot": 6,
-  "verbleibend_blau": 0
- },
- {
-  "nr": 55151,
-  "ende": "2026-12-17T22:10:10+00:00",
-  "sieger": "Rot",
-  "punkte_rot": 30,
-  "punkte_blau": 15,
-  "dauer_s": 152.4,
-  "verbleibend_rot": 1,
-  "verbleibend_blau": 0
- },
- {
-  "nr": 55150,
-  "ende": "2026-12-17T22:07:25+00:00",
-  "sieger": "Blau",
-  "punkte_rot": 0,
-  "punkte_blau": 30,
-  "dauer_s": 42.9,
-  "verbleibend_rot": 0,
-  "verbleibend_blau": 12
- },
- {
-  "nr": 55149,
-  "ende": "2026-12-17T22:06:30+00:00",
-  "sieger": "Blau",
-  "punkte_rot": 5,
-  "punkte_blau": 30,
-  "dauer_s": 51.5,
-  "verbleibend_rot": 0,
-  "verbleibend_blau": 11
- },
- {
-  "nr": 55148,
-  "ende": "2026-12-17T22:05:26+00:00",
-  "sieger": "Blau",
-  "punkte_rot": 10,
-  "punkte_blau": 30,
-  "dauer_s": 58.6,
-  "verbleibend_rot": 0,
-  "verbleibend_blau": 6
- },
- {
-  "nr": 55147,
-  "ende": "2026-12-17T22:04:15+00:00",
-  "sieger": "Blau",
-  "punkte_rot": 11,
-  "punkte_blau": 30,
-  "dauer_s": 62.6,
-  "verbleibend_rot": 0,
-  "verbleibend_blau": 5
- },
- {
-  "nr": 55146,
-  "ende": "2026-12-17T22:03:01+00:00",
-  "sieger": "Rot",
-  "punkte_rot": 30,
-  "punkte_blau": 12,
-  "dauer_s": 68.2,
-  "verbleibend_rot": 4,
-  "verbleibend_blau": 0
- },
- {
-  "nr": 55145,
-  "ende": "2026-12-17T22:01:40+00:00",
-  "sieger": "Rot",
-  "punkte_rot": 30,
-  "punkte_blau": 8,
-  "dauer_s": 60.7,
-  "verbleibend_rot": 8,
-  "verbleibend_blau": 0
- },
- {
-  "nr": 55144,
-  "ende": "2026-12-17T22:00:28+00:00",
-  "sieger": "Rot",
-  "punkte_rot": 30,
-  "punkte_blau": 11,
-  "dauer_s": 65.3,
-  "verbleibend_rot": 5,
-  "verbleibend_blau": 0
- },
- {
-  "nr": 55143,
-  "ende": "2026-12-17T21:59:10+00:00",
-  "sieger": "Rot",
-  "punkte_rot": 30,
-  "punkte_blau": 12,
-  "dauer_s": 63.4,
-  "verbleibend_rot": 4,
-  "verbleibend_blau": 0
- },
- {
-  "nr": 55142,
-  "ende": "2026-12-17T21:57:54+00:00",
-  "sieger": "Blau",
-  "punkte_rot": 14,
-  "punkte_blau": 30,
-  "dauer_s": 75.4,
-  "verbleibend_rot": 0,
-  "verbleibend_blau": 2
- },
- {
-  "nr": 55141,
-  "ende": "2026-12-17T21:56:26+00:00",
-  "sieger": "Unentschieden",
-  "punkte_rot": 15,
-  "punkte_blau": 15,
-  "dauer_s": 900.0,
-  "verbleibend_rot": 1,
-  "verbleibend_blau": 1
- },
- {
-  "nr": 55140,
-  "ende": "2026-12-17T21:41:14+00:00",
-  "sieger": "Blau",
-  "punkte_rot": 9,
-  "punkte_blau": 30,
-  "dauer_s": 54.6,
-  "verbleibend_rot": 0,
-  "verbleibend_blau": 7
- },
- {
-  "nr": 55139,
-  "ende": "2026-12-17T21:40:07+00:00",
-  "sieger": "Rot",
-  "punkte_rot": 30,
-  "punkte_blau": 14,
-  "dauer_s": 58.2,
-  "verbleibend_rot": 2,
-  "verbleibend_blau": 0
- },
- {
-  "nr": 55138,
-  "ende": "2026-12-17T21:38:57+00:00",
-  "sieger": "Rot",
-  "punkte_rot": 30,
-  "punkte_blau": 5,
-  "dauer_s": 51.1,
-  "verbleibend_rot": 11,
-  "verbleibend_blau": 0
- },
- {
-  "nr": 55137,
-  "ende": "2026-12-17T21:37:53+00:00",
-  "sieger": "Rot",
-  "punkte_rot": 30,
-  "punkte_blau": 5,
-  "dauer_s": 46.6,
-  "verbleibend_rot": 11,
-  "verbleibend_blau": 0
- },
- {
-  "nr": 55136,
-  "ende": "2026-12-17T21:36:55+00:00",
-  "sieger": "Blau",
-  "punkte_rot": 8,
-  "punkte_blau": 30,
-  "dauer_s": 57.1,
-  "verbleibend_rot": 0,
-  "verbleibend_blau": 8
- },
- {
-  "nr": 55135,
-  "ende": "2026-12-17T21:35:45+00:00",
-  "sieger": "Blau",
-  "punkte_rot": 11,
-  "punkte_blau": 30,
-  "dauer_s": 66.5,
-  "verbleibend_rot": 0,
-  "verbleibend_blau": 5
- },
- {
-  "nr": 55134,
-  "ende": "2026-12-17T21:34:26+00:00",
-  "sieger": "Blau",
-  "punkte_rot": 0,
-  "punkte_blau": 30,
-  "dauer_s": 48.5,
-  "verbleibend_rot": 0,
-  "verbleibend_blau": 12
- },
- {
-  "nr": 55133,
-  "ende": "2026-12-17T21:33:26+00:00",
-  "sieger": "Blau",
-  "punkte_rot": 15,
-  "punkte_blau": 30,
-  "dauer_s": 90.2,
-  "verbleibend_rot": 0,
-  "verbleibend_blau": 1
- },
- {
-  "nr": 55132,
-  "ende": "2026-12-17T21:31:43+00:00",
-  "sieger": "Rot",
-  "punkte_rot": 30,
-  "punkte_blau": 6,
-  "dauer_s": 52.4,
-  "verbleibend_rot": 10,
-  "verbleibend_blau": 0
- },
- {
-  "nr": 55131,
-  "ende": "2026-12-17T21:30:39+00:00",
-  "sieger": "Rot",
-  "punkte_rot": 30,
-  "punkte_blau": 12,
-  "dauer_s": 78.0,
-  "verbleibend_rot": 4,
-  "verbleibend_blau": 0
- },
- {
-  "nr": 55130,
-  "ende": "2026-12-17T21:29:09+00:00",
-  "sieger": "Rot",
-  "punkte_rot": 30,
-  "punkte_blau": 12,
-  "dauer_s": 75.4,
-  "verbleibend_rot": 4,
-  "verbleibend_blau": 0
- },
- {
-  "nr": 55129,
-  "ende": "2026-12-17T21:27:41+00:00",
-  "sieger": "Blau",
-  "punkte_rot": 11,
-  "punkte_blau": 30,
-  "dauer_s": 62.5,
-  "verbleibend_rot": 0,
-  "verbleibend_blau": 5
- },
- {
-  "nr": 55128,
-  "ende": "2026-12-17T21:26:26+00:00",
-  "sieger": "Blau",
-  "punkte_rot": 12,
-  "punkte_blau": 30,
-  "dauer_s": 65.4,
-  "verbleibend_rot": 0,
-  "verbleibend_blau": 4
- },
- {
-  "nr": 55127,
-  "ende": "2026-12-17T21:25:08+00:00",
-  "sieger": "Blau",
-  "punkte_rot": 10,
-  "punkte_blau": 30,
-  "dauer_s": 60.0,
-  "verbleibend_rot": 0,
-  "verbleibend_blau": 6
- },
- {
-  "nr": 55126,
-  "ende": "2026-12-17T21:23:56+00:00",
-  "sieger": "Rot",
-  "punkte_rot": 30,
-  "punkte_blau": 15,
-  "dauer_s": 201.4,
-  "verbleibend_rot": 1,
-  "verbleibend_blau": 0
- },
- {
-  "nr": 55125,
-  "ende": "2026-12-17T21:20:23+00:00",
-  "sieger": "Blau",
-  "punkte_rot": 7,
-  "punkte_blau": 30,
-  "dauer_s": 53.8,
-  "verbleibend_rot": 0,
-  "verbleibend_blau": 9
- },
- {
-  "nr": 55124,
-  "ende": "2026-12-17T21:19:17+00:00",
-  "sieger": "Rot",
-  "punkte_rot": 30,
-  "punkte_blau": 13,
-  "dauer_s": 66.2,
-  "verbleibend_rot": 3,
-  "verbleibend_blau": 0
- },
- {
-  "nr": 55123,
-  "ende": "2026-12-17T21:17:58+00:00",
-  "sieger": "Blau",
-  "punkte_rot": 7,
-  "punkte_blau": 30,
-  "dauer_s": 55.1,
-  "verbleibend_rot": 0,
-  "verbleibend_blau": 9
- },
- {
-  "nr": 55122,
-  "ende": "2026-12-17T21:16:51+00:00",
-  "sieger": "Rot",
-  "punkte_rot": 30,
-  "punkte_blau": 8,
-  "dauer_s": 58.4,
-  "verbleibend_rot": 8,
-  "verbleibend_blau": 0
- },
- {
-  "nr": 55121,
-  "ende": "2026-12-17T21:15:40+00:00",
-  "sieger": "Rot",
-  "punkte_rot": 30,
-  "punkte_blau": 7,
-  "dauer_s": 53.1,
-  "verbleibend_rot": 9,
-  "verbleibend_blau": 0
- },
- {
-  "nr": 55120,
-  "ende": "2026-12-17T21:14:35+00:00",
-  "sieger": "Blau",
-  "punkte_rot": 8,
-  "punkte_blau": 30,
-  "dauer_s": 68.0,
-  "verbleibend_rot": 0,
-  "verbleibend_blau": 8
- },
- {
-  "nr": 55119,
-  "ende": "2026-12-17T21:13:15+00:00",
-  "sieger": "Blau",
-  "punkte_rot": 15,
-  "punkte_blau": 30,
-  "dauer_s": 260.1,
-  "verbleibend_rot": 0,
-  "verbleibend_blau": 1
- },
- {
-  "nr": 55118,
-  "ende": "2026-12-17T21:08:43+00:00",
-  "sieger": "Blau",
-  "punkte_rot": 0,
-  "punkte_blau": 30,
-  "dauer_s": 45.4,
-  "verbleibend_rot": 0,
-  "verbleibend_blau": 12
- },
- {
-  "nr": 55117,
-  "ende": "2026-12-17T21:07:44+00:00",
-  "sieger": "Blau",
-  "punkte_rot": 12,
-  "punkte_blau": 30,
-  "dauer_s": 65.9,
-  "verbleibend_rot": 0,
-  "verbleibend_blau": 4
- },
- {
-  "nr": 55116,
-  "ende": "2026-12-17T21:06:26+00:00",
-  "sieger": "Rot",
-  "punkte_rot": 30,
-  "punkte_blau": 7,
-  "dauer_s": 59.4,
-  "verbleibend_rot": 9,
-  "verbleibend_blau": 0
- },
- {
-  "nr": 55115,
-  "ende": "2026-12-17T21:05:15+00:00",
-  "sieger": "Blau",
-  "punkte_rot": 5,
-  "punkte_blau": 30,
-  "dauer_s": 49.9,
-  "verbleibend_rot": 0,
-  "verbleibend_blau": 11
- },
- {
-  "nr": 55114,
-  "ende": "2026-12-17T21:04:13+00:00",
-  "sieger": "Blau",
-  "punkte_rot": 12,
-  "punkte_blau": 30,
-  "dauer_s": 68.8,
-  "verbleibend_rot": 0,
-  "verbleibend_blau": 4
- },
- {
-  "nr": 55113,
-  "ende": "2026-12-17T21:02:52+00:00",
-  "sieger": "Blau",
-  "punkte_rot": 15,
-  "punkte_blau": 30,
-  "dauer_s": 82.7,
-  "verbleibend_rot": 0,
-  "verbleibend_blau": 1
- },
- {
-  "nr": 55112,
-  "ende": "2026-12-17T21:01:17+00:00",
-  "sieger": "Rot",
-  "punkte_rot": 30,
-  "punkte_blau": 12,
-  "dauer_s": 68.0,
-  "verbleibend_rot": 4,
-  "verbleibend_blau": 0
- },
- {
-  "nr": 55111,
-  "ende": "2026-12-17T20:59:57+00:00",
-  "sieger": "Rot",
-  "punkte_rot": 30,
-  "punkte_blau": 11,
-  "dauer_s": 60.3,
-  "verbleibend_rot": 5,
-  "verbleibend_blau": 0
- },
- {
-  "nr": 55110,
-  "ende": "2026-12-17T20:58:44+00:00",
-  "sieger": "Rot",
-  "punkte_rot": 30,
-  "punkte_blau": 15,
-  "dauer_s": 158.7,
-  "verbleibend_rot": 1,
-  "verbleibend_blau": 0
- },
- {
-  "nr": 55109,
-  "ende": "2026-12-17T20:55:53+00:00",
-  "sieger": "Blau",
-  "punkte_rot": 10,
-  "punkte_blau": 30,
-  "dauer_s": 60.4,
-  "verbleibend_rot": 0,
-  "verbleibend_blau": 6
- },
- {
-  "nr": 55108,
-  "ende": "2026-12-17T20:54:41+00:00",
-  "sieger": "Blau",
-  "punkte_rot": 15,
-  "punkte_blau": 30,
-  "dauer_s": 217.9,
-  "verbleibend_rot": 0,
-  "verbleibend_blau": 1
- },
- {
-  "nr": 55107,
-  "ende": "2026-12-17T20:50:51+00:00",
-  "sieger": "Blau",
-  "punkte_rot": 15,
-  "punkte_blau": 30,
-  "dauer_s": 70.5,
-  "verbleibend_rot": 0,
-  "verbleibend_blau": 1
- },
- {
-  "nr": 55106,
-  "ende": "2026-12-17T20:49:28+00:00",
-  "sieger": "Blau",
-  "punkte_rot": 8,
-  "punkte_blau": 30,
-  "dauer_s": 56.6,
-  "verbleibend_rot": 0,
-  "verbleibend_blau": 8
- },
- {
-  "nr": 55105,
-  "ende": "2026-12-17T20:48:20+00:00",
-  "sieger": "Rot",
-  "punkte_rot": 30,
-  "punkte_blau": 10,
-  "dauer_s": 59.4,
-  "verbleibend_rot": 6,
-  "verbleibend_blau": 0
- },
- {
-  "nr": 55104,
-  "ende": "2026-12-17T20:47:08+00:00",
-  "sieger": "Blau",
-  "punkte_rot": 0,
-  "punkte_blau": 30,
-  "dauer_s": 48.4,
-  "verbleibend_rot": 0,
-  "verbleibend_blau": 12
- },
- {
-  "nr": 55103,
-  "ende": "2026-12-17T20:46:07+00:00",
-  "sieger": "Blau",
-  "punkte_rot": 15,
-  "punkte_blau": 30,
-  "dauer_s": 76.1,
-  "verbleibend_rot": 0,
-  "verbleibend_blau": 1
- },
- {
-  "nr": 55102,
-  "ende": "2026-12-17T20:44:39+00:00",
-  "sieger": "Blau",
-  "punkte_rot": 1,
-  "punkte_blau": 30,
-  "dauer_s": 50.9,
-  "verbleibend_rot": 0,
-  "verbleibend_blau": 11
- },
- {
-  "nr": 55101,
-  "ende": "2026-12-17T20:43:36+00:00",
-  "sieger": "Rot",
-  "punkte_rot": 30,
-  "punkte_blau": 15,
-  "dauer_s": 635.3,
-  "verbleibend_rot": 1,
-  "verbleibend_blau": 0
- },
- {
-  "nr": 55100,
-  "ende": "2026-12-17T20:32:49+00:00",
-  "sieger": "Blau",
-  "punkte_rot": 10,
-  "punkte_blau": 30,
-  "dauer_s": 57.9,
-  "verbleibend_rot": 0,
-  "verbleibend_blau": 6
- },
- {
-  "nr": 55099,
-  "ende": "2026-12-17T20:31:38+00:00",
-  "sieger": "Rot",
-  "punkte_rot": 30,
-  "punkte_blau": 9,
-  "dauer_s": 58.0,
   "verbleibend_rot": 7,
   "verbleibend_blau": 0
  },
  {
-  "nr": 55098,
-  "ende": "2026-12-17T20:30:28+00:00",
-  "sieger": "Blau",
-  "punkte_rot": 0,
-  "punkte_blau": 30,
-  "dauer_s": 52.5,
-  "verbleibend_rot": 0,
-  "verbleibend_blau": 12
- },
- {
-  "nr": 55097,
-  "ende": "2026-12-17T20:29:23+00:00",
-  "sieger": "Rot",
-  "punkte_rot": 30,
-  "punkte_blau": 9,
-  "dauer_s": 59.4,
-  "verbleibend_rot": 7,
-  "verbleibend_blau": 0
- },
- {
-  "nr": 55096,
-  "ende": "2026-12-17T20:28:12+00:00",
-  "sieger": "Rot",
-  "punkte_rot": 30,
-  "punkte_blau": 10,
-  "dauer_s": 55.7,
-  "verbleibend_rot": 6,
-  "verbleibend_blau": 0
- },
- {
-  "nr": 55095,
-  "ende": "2026-12-17T20:27:04+00:00",
-  "sieger": "Blau",
-  "punkte_rot": 8,
-  "punkte_blau": 30,
-  "dauer_s": 60.2,
-  "verbleibend_rot": 0,
-  "verbleibend_blau": 8
- },
- {
-  "nr": 55094,
-  "ende": "2026-12-17T20:25:52+00:00",
-  "sieger": "Rot",
-  "punkte_rot": 30,
-  "punkte_blau": 5,
-  "dauer_s": 59.4,
-  "verbleibend_rot": 11,
-  "verbleibend_blau": 0
- },
- {
-  "nr": 55093,
-  "ende": "2026-12-17T20:24:40+00:00",
-  "sieger": "Rot",
-  "punkte_rot": 30,
-  "punkte_blau": 8,
-  "dauer_s": 58.2,
-  "verbleibend_rot": 8,
-  "verbleibend_blau": 0
- },
- {
-  "nr": 55092,
-  "ende": "2026-12-17T20:23:30+00:00",
+  "nr": 55932,
+  "ende": "2026-12-18T23:02:27+00:00",
   "sieger": "Blau",
   "punkte_rot": 15,
   "punkte_blau": 30,
-  "dauer_s": 87.8,
+  "dauer_s": 135.8,
   "verbleibend_rot": 0,
   "verbleibend_blau": 1
  },
  {
-  "nr": 55091,
-  "ende": "2026-12-17T20:21:50+00:00",
-  "sieger": "Rot",
-  "punkte_rot": 30,
-  "punkte_blau": 0,
-  "dauer_s": 44.0,
-  "verbleibend_rot": 12,
-  "verbleibend_blau": 0
- },
- {
-  "nr": 55090,
-  "ende": "2026-12-17T20:20:54+00:00",
-  "sieger": "Blau",
-  "punkte_rot": 15,
-  "punkte_blau": 30,
-  "dauer_s": 302.3,
-  "verbleibend_rot": 0,
-  "verbleibend_blau": 1
- },
- {
-  "nr": 55089,
-  "ende": "2026-12-17T20:15:40+00:00",
-  "sieger": "Blau",
-  "punkte_rot": 0,
-  "punkte_blau": 30,
-  "dauer_s": 46.8,
-  "verbleibend_rot": 0,
-  "verbleibend_blau": 12
- },
- {
-  "nr": 55088,
-  "ende": "2026-12-17T20:14:41+00:00",
-  "sieger": "Rot",
-  "punkte_rot": 30,
-  "punkte_blau": 12,
-  "dauer_s": 63.2,
-  "verbleibend_rot": 4,
-  "verbleibend_blau": 0
- },
- {
-  "nr": 55087,
-  "ende": "2026-12-17T20:13:25+00:00",
-  "sieger": "Rot",
-  "punkte_rot": 30,
-  "punkte_blau": 15,
-  "dauer_s": 178.9,
-  "verbleibend_rot": 1,
-  "verbleibend_blau": 0
- },
- {
-  "nr": 55086,
-  "ende": "2026-12-17T20:10:14+00:00",
-  "sieger": "Blau",
-  "punkte_rot": 15,
-  "punkte_blau": 30,
-  "dauer_s": 260.5,
-  "verbleibend_rot": 0,
-  "verbleibend_blau": 1
- },
- {
-  "nr": 55085,
-  "ende": "2026-12-17T20:05:41+00:00",
-  "sieger": "Rot",
-  "punkte_rot": 30,
-  "punkte_blau": 11,
-  "dauer_s": 177.6,
-  "verbleibend_rot": 5,
-  "verbleibend_blau": 0
- },
- {
-  "nr": 55084,
-  "ende": "2026-12-17T20:02:31+00:00",
+  "nr": 55931,
+  "ende": "2026-12-18T23:00:00+00:00",
   "sieger": "Blau",
   "punkte_rot": 15,
   "punkte_blau": 30,
@@ -970,32 +30,972 @@
   "verbleibend_blau": 1
  },
  {
-  "nr": 55083,
-  "ende": "2026-12-17T20:00:58+00:00",
+  "nr": 55930,
+  "ende": "2026-12-18T22:58:27+00:00",
+  "sieger": "Blau",
+  "punkte_rot": 5,
+  "punkte_blau": 30,
+  "dauer_s": 51.2,
+  "verbleibend_rot": 0,
+  "verbleibend_blau": 11
+ },
+ {
+  "nr": 55929,
+  "ende": "2026-12-18T22:57:23+00:00",
+  "sieger": "Rot",
+  "punkte_rot": 30,
+  "punkte_blau": 0,
+  "dauer_s": 43.4,
+  "verbleibend_rot": 12,
+  "verbleibend_blau": 0
+ },
+ {
+  "nr": 55928,
+  "ende": "2026-12-18T22:56:28+00:00",
+  "sieger": "Blau",
+  "punkte_rot": 7,
+  "punkte_blau": 30,
+  "dauer_s": 55.1,
+  "verbleibend_rot": 0,
+  "verbleibend_blau": 9
+ },
+ {
+  "nr": 55927,
+  "ende": "2026-12-18T22:55:21+00:00",
+  "sieger": "Blau",
+  "punkte_rot": 10,
+  "punkte_blau": 30,
+  "dauer_s": 58.0,
+  "verbleibend_rot": 0,
+  "verbleibend_blau": 6
+ },
+ {
+  "nr": 55926,
+  "ende": "2026-12-18T22:54:10+00:00",
+  "sieger": "Rot",
+  "punkte_rot": 30,
+  "punkte_blau": 15,
+  "dauer_s": 349.7,
+  "verbleibend_rot": 1,
+  "verbleibend_blau": 0
+ },
+ {
+  "nr": 55925,
+  "ende": "2026-12-18T22:48:08+00:00",
+  "sieger": "Rot",
+  "punkte_rot": 30,
+  "punkte_blau": 8,
+  "dauer_s": 78.5,
+  "verbleibend_rot": 8,
+  "verbleibend_blau": 0
+ },
+ {
+  "nr": 55924,
+  "ende": "2026-12-18T22:46:38+00:00",
   "sieger": "Rot",
   "punkte_rot": 30,
   "punkte_blau": 11,
-  "dauer_s": 68.6,
+  "dauer_s": 60.4,
   "verbleibend_rot": 5,
   "verbleibend_blau": 0
  },
  {
-  "nr": 55082,
-  "ende": "2026-12-17T19:59:38+00:00",
+  "nr": 55923,
+  "ende": "2026-12-18T22:45:25+00:00",
+  "sieger": "Blau",
+  "punkte_rot": 8,
+  "punkte_blau": 30,
+  "dauer_s": 62.0,
+  "verbleibend_rot": 0,
+  "verbleibend_blau": 8
+ },
+ {
+  "nr": 55922,
+  "ende": "2026-12-18T22:44:11+00:00",
+  "sieger": "Blau",
+  "punkte_rot": 10,
+  "punkte_blau": 30,
+  "dauer_s": 68.8,
+  "verbleibend_rot": 0,
+  "verbleibend_blau": 6
+ },
+ {
+  "nr": 55921,
+  "ende": "2026-12-18T22:42:50+00:00",
+  "sieger": "Blau",
+  "punkte_rot": 13,
+  "punkte_blau": 30,
+  "dauer_s": 66.0,
+  "verbleibend_rot": 0,
+  "verbleibend_blau": 3
+ },
+ {
+  "nr": 55920,
+  "ende": "2026-12-18T22:41:32+00:00",
+  "sieger": "Rot",
+  "punkte_rot": 30,
+  "punkte_blau": 0,
+  "dauer_s": 51.0,
+  "verbleibend_rot": 12,
+  "verbleibend_blau": 0
+ },
+ {
+  "nr": 55919,
+  "ende": "2026-12-18T22:40:28+00:00",
   "sieger": "Rot",
   "punkte_rot": 30,
   "punkte_blau": 7,
-  "dauer_s": 55.3,
+  "dauer_s": 67.2,
   "verbleibend_rot": 9,
   "verbleibend_blau": 0
  },
  {
-  "nr": 55081,
-  "ende": "2026-12-17T19:58:29+00:00",
+  "nr": 55918,
+  "ende": "2026-12-18T22:39:09+00:00",
+  "sieger": "Rot",
+  "punkte_rot": 30,
+  "punkte_blau": 8,
+  "dauer_s": 58.7,
+  "verbleibend_rot": 8,
+  "verbleibend_blau": 0
+ },
+ {
+  "nr": 55917,
+  "ende": "2026-12-18T22:37:58+00:00",
+  "sieger": "Blau",
+  "punkte_rot": 13,
+  "punkte_blau": 30,
+  "dauer_s": 74.0,
+  "verbleibend_rot": 0,
+  "verbleibend_blau": 3
+ },
+ {
+  "nr": 55916,
+  "ende": "2026-12-18T22:36:32+00:00",
+  "sieger": "Blau",
+  "punkte_rot": 10,
+  "punkte_blau": 30,
+  "dauer_s": 78.2,
+  "verbleibend_rot": 0,
+  "verbleibend_blau": 6
+ },
+ {
+  "nr": 55915,
+  "ende": "2026-12-18T22:35:02+00:00",
+  "sieger": "Rot",
+  "punkte_rot": 30,
+  "punkte_blau": 15,
+  "dauer_s": 149.6,
+  "verbleibend_rot": 1,
+  "verbleibend_blau": 0
+ },
+ {
+  "nr": 55914,
+  "ende": "2026-12-18T22:32:20+00:00",
+  "sieger": "Rot",
+  "punkte_rot": 30,
+  "punkte_blau": 13,
+  "dauer_s": 65.7,
+  "verbleibend_rot": 3,
+  "verbleibend_blau": 0
+ },
+ {
+  "nr": 55913,
+  "ende": "2026-12-18T22:31:02+00:00",
+  "sieger": "Blau",
+  "punkte_rot": 9,
+  "punkte_blau": 30,
+  "dauer_s": 75.8,
+  "verbleibend_rot": 0,
+  "verbleibend_blau": 7
+ },
+ {
+  "nr": 55912,
+  "ende": "2026-12-18T22:29:34+00:00",
+  "sieger": "Blau",
+  "punkte_rot": 7,
+  "punkte_blau": 30,
+  "dauer_s": 48.6,
+  "verbleibend_rot": 0,
+  "verbleibend_blau": 5
+ },
+ {
+  "nr": 55911,
+  "ende": "2026-12-18T22:28:33+00:00",
+  "sieger": "Rot",
+  "punkte_rot": 30,
+  "punkte_blau": 5,
+  "dauer_s": 51.7,
+  "verbleibend_rot": 11,
+  "verbleibend_blau": 0
+ },
+ {
+  "nr": 55910,
+  "ende": "2026-12-18T22:27:29+00:00",
+  "sieger": "Blau",
+  "punkte_rot": 7,
+  "punkte_blau": 30,
+  "dauer_s": 57.3,
+  "verbleibend_rot": 0,
+  "verbleibend_blau": 9
+ },
+ {
+  "nr": 55909,
+  "ende": "2026-12-18T22:26:20+00:00",
+  "sieger": "Rot",
+  "punkte_rot": 30,
+  "punkte_blau": 0,
+  "dauer_s": 46.0,
+  "verbleibend_rot": 12,
+  "verbleibend_blau": 0
+ },
+ {
+  "nr": 55908,
+  "ende": "2026-12-18T22:25:22+00:00",
+  "sieger": "Blau",
+  "punkte_rot": 13,
+  "punkte_blau": 30,
+  "dauer_s": 110.9,
+  "verbleibend_rot": 0,
+  "verbleibend_blau": 3
+ },
+ {
+  "nr": 55907,
+  "ende": "2026-12-18T22:23:18+00:00",
+  "sieger": "Blau",
+  "punkte_rot": 12,
+  "punkte_blau": 30,
+  "dauer_s": 64.8,
+  "verbleibend_rot": 0,
+  "verbleibend_blau": 4
+ },
+ {
+  "nr": 55906,
+  "ende": "2026-12-18T22:22:01+00:00",
+  "sieger": "Blau",
+  "punkte_rot": 18,
+  "punkte_blau": 30,
+  "dauer_s": 54.0,
+  "verbleibend_rot": 0,
+  "verbleibend_blau": 8
+ },
+ {
+  "nr": 55905,
+  "ende": "2026-12-18T22:20:55+00:00",
+  "sieger": "Rot",
+  "punkte_rot": 30,
+  "punkte_blau": 10,
+  "dauer_s": 61.9,
+  "verbleibend_rot": 6,
+  "verbleibend_blau": 0
+ },
+ {
+  "nr": 55904,
+  "ende": "2026-12-18T22:19:41+00:00",
+  "sieger": "Blau",
+  "punkte_rot": 15,
+  "punkte_blau": 30,
+  "dauer_s": 281.0,
+  "verbleibend_rot": 0,
+  "verbleibend_blau": 1
+ },
+ {
+  "nr": 55903,
+  "ende": "2026-12-18T22:14:47+00:00",
+  "sieger": "Rot",
+  "punkte_rot": 30,
+  "punkte_blau": 11,
+  "dauer_s": 64.4,
+  "verbleibend_rot": 5,
+  "verbleibend_blau": 0
+ },
+ {
+  "nr": 55902,
+  "ende": "2026-12-18T22:13:31+00:00",
+  "sieger": "Blau",
+  "punkte_rot": 14,
+  "punkte_blau": 30,
+  "dauer_s": 74.4,
+  "verbleibend_rot": 0,
+  "verbleibend_blau": 2
+ },
+ {
+  "nr": 55901,
+  "ende": "2026-12-18T22:12:04+00:00",
+  "sieger": "Rot",
+  "punkte_rot": 30,
+  "punkte_blau": 15,
+  "dauer_s": 85.0,
+  "verbleibend_rot": 1,
+  "verbleibend_blau": 0
+ },
+ {
+  "nr": 55900,
+  "ende": "2026-12-18T22:10:27+00:00",
+  "sieger": "Rot",
+  "punkte_rot": 30,
+  "punkte_blau": 15,
+  "dauer_s": 133.8,
+  "verbleibend_rot": 1,
+  "verbleibend_blau": 0
+ },
+ {
+  "nr": 55899,
+  "ende": "2026-12-18T22:08:01+00:00",
+  "sieger": "Blau",
+  "punkte_rot": 7,
+  "punkte_blau": 30,
+  "dauer_s": 57.3,
+  "verbleibend_rot": 0,
+  "verbleibend_blau": 9
+ },
+ {
+  "nr": 55898,
+  "ende": "2026-12-18T22:06:51+00:00",
+  "sieger": "Rot",
+  "punkte_rot": 30,
+  "punkte_blau": 9,
+  "dauer_s": 78.8,
+  "verbleibend_rot": 7,
+  "verbleibend_blau": 0
+ },
+ {
+  "nr": 55897,
+  "ende": "2026-12-18T22:05:21+00:00",
+  "sieger": "Rot",
+  "punkte_rot": 30,
+  "punkte_blau": 15,
+  "dauer_s": 141.4,
+  "verbleibend_rot": 1,
+  "verbleibend_blau": 0
+ },
+ {
+  "nr": 55896,
+  "ende": "2026-12-18T22:02:47+00:00",
+  "sieger": "Rot",
+  "punkte_rot": 30,
+  "punkte_blau": 6,
+  "dauer_s": 49.3,
+  "verbleibend_rot": 10,
+  "verbleibend_blau": 0
+ },
+ {
+  "nr": 55895,
+  "ende": "2026-12-18T22:01:45+00:00",
+  "sieger": "Rot",
+  "punkte_rot": 30,
+  "punkte_blau": 10,
+  "dauer_s": 62.8,
+  "verbleibend_rot": 6,
+  "verbleibend_blau": 0
+ },
+ {
+  "nr": 55894,
+  "ende": "2026-12-18T22:00:30+00:00",
+  "sieger": "Rot",
+  "punkte_rot": 30,
+  "punkte_blau": 9,
+  "dauer_s": 53.7,
+  "verbleibend_rot": 7,
+  "verbleibend_blau": 0
+ },
+ {
+  "nr": 55893,
+  "ende": "2026-12-18T21:59:25+00:00",
+  "sieger": "Rot",
+  "punkte_rot": 30,
+  "punkte_blau": 15,
+  "dauer_s": 276.2,
+  "verbleibend_rot": 1,
+  "verbleibend_blau": 0
+ },
+ {
+  "nr": 55892,
+  "ende": "2026-12-18T21:54:36+00:00",
+  "sieger": "Rot",
+  "punkte_rot": 30,
+  "punkte_blau": 15,
+  "dauer_s": 271.1,
+  "verbleibend_rot": 1,
+  "verbleibend_blau": 0
+ },
+ {
+  "nr": 55891,
+  "ende": "2026-12-18T21:49:52+00:00",
+  "sieger": "Blau",
+  "punkte_rot": 12,
+  "punkte_blau": 30,
+  "dauer_s": 65.1,
+  "verbleibend_rot": 0,
+  "verbleibend_blau": 4
+ },
+ {
+  "nr": 55890,
+  "ende": "2026-12-18T21:48:34+00:00",
+  "sieger": "Rot",
+  "punkte_rot": 30,
+  "punkte_blau": 6,
+  "dauer_s": 54.0,
+  "verbleibend_rot": 10,
+  "verbleibend_blau": 0
+ },
+ {
+  "nr": 55889,
+  "ende": "2026-12-18T21:47:28+00:00",
+  "sieger": "Rot",
+  "punkte_rot": 30,
+  "punkte_blau": 14,
+  "dauer_s": 202.3,
+  "verbleibend_rot": 2,
+  "verbleibend_blau": 0
+ },
+ {
+  "nr": 55888,
+  "ende": "2026-12-18T21:43:54+00:00",
+  "sieger": "Rot",
+  "punkte_rot": 30,
+  "punkte_blau": 8,
+  "dauer_s": 66.0,
+  "verbleibend_rot": 8,
+  "verbleibend_blau": 0
+ },
+ {
+  "nr": 55887,
+  "ende": "2026-12-18T21:42:36+00:00",
+  "sieger": "Rot",
+  "punkte_rot": 30,
+  "punkte_blau": 11,
+  "dauer_s": 65.3,
+  "verbleibend_rot": 5,
+  "verbleibend_blau": 0
+ },
+ {
+  "nr": 55886,
+  "ende": "2026-12-18T21:41:18+00:00",
+  "sieger": "Blau",
+  "punkte_rot": 0,
+  "punkte_blau": 30,
+  "dauer_s": 50.2,
+  "verbleibend_rot": 0,
+  "verbleibend_blau": 12
+ },
+ {
+  "nr": 55885,
+  "ende": "2026-12-18T21:40:15+00:00",
+  "sieger": "Blau",
+  "punkte_rot": 12,
+  "punkte_blau": 30,
+  "dauer_s": 92.8,
+  "verbleibend_rot": 0,
+  "verbleibend_blau": 4
+ },
+ {
+  "nr": 55884,
+  "ende": "2026-12-18T21:38:30+00:00",
+  "sieger": "Blau",
+  "punkte_rot": 6,
+  "punkte_blau": 30,
+  "dauer_s": 53.7,
+  "verbleibend_rot": 0,
+  "verbleibend_blau": 10
+ },
+ {
+  "nr": 55883,
+  "ende": "2026-12-18T21:37:24+00:00",
+  "sieger": "Rot",
+  "punkte_rot": 30,
+  "punkte_blau": 6,
+  "dauer_s": 59.2,
+  "verbleibend_rot": 10,
+  "verbleibend_blau": 0
+ },
+ {
+  "nr": 55882,
+  "ende": "2026-12-18T21:36:13+00:00",
+  "sieger": "Rot",
+  "punkte_rot": 30,
+  "punkte_blau": 12,
+  "dauer_s": 73.2,
+  "verbleibend_rot": 4,
+  "verbleibend_blau": 0
+ },
+ {
+  "nr": 55881,
+  "ende": "2026-12-18T21:34:47+00:00",
+  "sieger": "Rot",
+  "punkte_rot": 30,
+  "punkte_blau": 0,
+  "dauer_s": 48.1,
+  "verbleibend_rot": 12,
+  "verbleibend_blau": 0
+ },
+ {
+  "nr": 55880,
+  "ende": "2026-12-18T21:33:47+00:00",
+  "sieger": "Rot",
+  "punkte_rot": 30,
+  "punkte_blau": 7,
+  "dauer_s": 58.0,
+  "verbleibend_rot": 9,
+  "verbleibend_blau": 0
+ },
+ {
+  "nr": 55879,
+  "ende": "2026-12-18T21:32:35+00:00",
+  "sieger": "Blau",
+  "punkte_rot": 6,
+  "punkte_blau": 30,
+  "dauer_s": 57.8,
+  "verbleibend_rot": 0,
+  "verbleibend_blau": 10
+ },
+ {
+  "nr": 55878,
+  "ende": "2026-12-18T21:31:25+00:00",
+  "sieger": "Blau",
+  "punkte_rot": 6,
+  "punkte_blau": 30,
+  "dauer_s": 65.0,
+  "verbleibend_rot": 0,
+  "verbleibend_blau": 10
+ },
+ {
+  "nr": 55877,
+  "ende": "2026-12-18T21:30:08+00:00",
+  "sieger": "Blau",
+  "punkte_rot": 11,
+  "punkte_blau": 30,
+  "dauer_s": 62.1,
+  "verbleibend_rot": 0,
+  "verbleibend_blau": 5
+ },
+ {
+  "nr": 55876,
+  "ende": "2026-12-18T21:28:54+00:00",
+  "sieger": "Blau",
+  "punkte_rot": 15,
+  "punkte_blau": 30,
+  "dauer_s": 518.9,
+  "verbleibend_rot": 0,
+  "verbleibend_blau": 1
+ },
+ {
+  "nr": 55875,
+  "ende": "2026-12-18T21:20:03+00:00",
+  "sieger": "Blau",
+  "punkte_rot": 11,
+  "punkte_blau": 30,
+  "dauer_s": 62.3,
+  "verbleibend_rot": 0,
+  "verbleibend_blau": 5
+ },
+ {
+  "nr": 55874,
+  "ende": "2026-12-18T21:18:48+00:00",
+  "sieger": "Rot",
+  "punkte_rot": 30,
+  "punkte_blau": 8,
+  "dauer_s": 59.0,
+  "verbleibend_rot": 8,
+  "verbleibend_blau": 0
+ },
+ {
+  "nr": 55873,
+  "ende": "2026-12-18T21:17:37+00:00",
+  "sieger": "Rot",
+  "punkte_rot": 30,
+  "punkte_blau": 9,
+  "dauer_s": 64.5,
+  "verbleibend_rot": 7,
+  "verbleibend_blau": 0
+ },
+ {
+  "nr": 55872,
+  "ende": "2026-12-18T21:16:20+00:00",
+  "sieger": "Blau",
+  "punkte_rot": 12,
+  "punkte_blau": 30,
+  "dauer_s": 68.0,
+  "verbleibend_rot": 0,
+  "verbleibend_blau": 4
+ },
+ {
+  "nr": 55871,
+  "ende": "2026-12-18T21:15:00+00:00",
+  "sieger": "Blau",
+  "punkte_rot": 12,
+  "punkte_blau": 30,
+  "dauer_s": 70.9,
+  "verbleibend_rot": 0,
+  "verbleibend_blau": 4
+ },
+ {
+  "nr": 55870,
+  "ende": "2026-12-18T21:13:37+00:00",
+  "sieger": "Rot",
+  "punkte_rot": 30,
+  "punkte_blau": 0,
+  "dauer_s": 52.4,
+  "verbleibend_rot": 12,
+  "verbleibend_blau": 0
+ },
+ {
+  "nr": 55869,
+  "ende": "2026-12-18T21:12:32+00:00",
+  "sieger": "Blau",
+  "punkte_rot": 21,
+  "punkte_blau": 30,
+  "dauer_s": 64.3,
+  "verbleibend_rot": 0,
+  "verbleibend_blau": 5
+ },
+ {
+  "nr": 55868,
+  "ende": "2026-12-18T21:11:15+00:00",
+  "sieger": "Rot",
+  "punkte_rot": 30,
+  "punkte_blau": 0,
+  "dauer_s": 46.3,
+  "verbleibend_rot": 12,
+  "verbleibend_blau": 0
+ },
+ {
+  "nr": 55867,
+  "ende": "2026-12-18T21:10:17+00:00",
+  "sieger": "Blau",
+  "punkte_rot": 13,
+  "punkte_blau": 30,
+  "dauer_s": 198.4,
+  "verbleibend_rot": 0,
+  "verbleibend_blau": 3
+ },
+ {
+  "nr": 55866,
+  "ende": "2026-12-18T21:06:46+00:00",
   "sieger": "Blau",
   "punkte_rot": 8,
   "punkte_blau": 30,
-  "dauer_s": 56.9,
+  "dauer_s": 61.2,
+  "verbleibend_rot": 0,
+  "verbleibend_blau": 8
+ },
+ {
+  "nr": 55865,
+  "ende": "2026-12-18T21:05:33+00:00",
+  "sieger": "Rot",
+  "punkte_rot": 30,
+  "punkte_blau": 15,
+  "dauer_s": 82.2,
+  "verbleibend_rot": 1,
+  "verbleibend_blau": 0
+ },
+ {
+  "nr": 55864,
+  "ende": "2026-12-18T21:03:59+00:00",
+  "sieger": "Rot",
+  "punkte_rot": 30,
+  "punkte_blau": 9,
+  "dauer_s": 52.7,
+  "verbleibend_rot": 7,
+  "verbleibend_blau": 0
+ },
+ {
+  "nr": 55863,
+  "ende": "2026-12-18T21:02:52+00:00",
+  "sieger": "Rot",
+  "punkte_rot": 30,
+  "punkte_blau": 12,
+  "dauer_s": 67.4,
+  "verbleibend_rot": 4,
+  "verbleibend_blau": 0
+ },
+ {
+  "nr": 55862,
+  "ende": "2026-12-18T21:01:33+00:00",
+  "sieger": "Rot",
+  "punkte_rot": 30,
+  "punkte_blau": 15,
+  "dauer_s": 152.4,
+  "verbleibend_rot": 1,
+  "verbleibend_blau": 0
+ },
+ {
+  "nr": 55861,
+  "ende": "2026-12-18T20:58:47+00:00",
+  "sieger": "Rot",
+  "punkte_rot": 30,
+  "punkte_blau": 9,
+  "dauer_s": 58.5,
+  "verbleibend_rot": 7,
+  "verbleibend_blau": 0
+ },
+ {
+  "nr": 55860,
+  "ende": "2026-12-18T20:57:36+00:00",
+  "sieger": "Blau",
+  "punkte_rot": 4,
+  "punkte_blau": 30,
+  "dauer_s": 52.5,
+  "verbleibend_rot": 0,
+  "verbleibend_blau": 8
+ },
+ {
+  "nr": 55859,
+  "ende": "2026-12-18T20:56:32+00:00",
+  "sieger": "Blau",
+  "punkte_rot": 0,
+  "punkte_blau": 30,
+  "dauer_s": 46.9,
+  "verbleibend_rot": 0,
+  "verbleibend_blau": 12
+ },
+ {
+  "nr": 55858,
+  "ende": "2026-12-18T20:55:30+00:00",
+  "sieger": "Blau",
+  "punkte_rot": 15,
+  "punkte_blau": 30,
+  "dauer_s": 314.8,
+  "verbleibend_rot": 0,
+  "verbleibend_blau": 1
+ },
+ {
+  "nr": 55857,
+  "ende": "2026-12-18T20:50:03+00:00",
+  "sieger": "Blau",
+  "punkte_rot": 15,
+  "punkte_blau": 30,
+  "dauer_s": 178.0,
+  "verbleibend_rot": 0,
+  "verbleibend_blau": 1
+ },
+ {
+  "nr": 55856,
+  "ende": "2026-12-18T20:46:53+00:00",
+  "sieger": "Blau",
+  "punkte_rot": 7,
+  "punkte_blau": 30,
+  "dauer_s": 56.5,
+  "verbleibend_rot": 0,
+  "verbleibend_blau": 9
+ },
+ {
+  "nr": 55855,
+  "ende": "2026-12-18T20:45:44+00:00",
+  "sieger": "Rot",
+  "punkte_rot": 30,
+  "punkte_blau": 0,
+  "dauer_s": 47.7,
+  "verbleibend_rot": 12,
+  "verbleibend_blau": 0
+ },
+ {
+  "nr": 55854,
+  "ende": "2026-12-18T20:44:43+00:00",
+  "sieger": "Rot",
+  "punkte_rot": 30,
+  "punkte_blau": 5,
+  "dauer_s": 55.3,
+  "verbleibend_rot": 11,
+  "verbleibend_blau": 0
+ },
+ {
+  "nr": 55853,
+  "ende": "2026-12-18T20:43:36+00:00",
+  "sieger": "Rot",
+  "punkte_rot": 30,
+  "punkte_blau": 8,
+  "dauer_s": 57.5,
+  "verbleibend_rot": 8,
+  "verbleibend_blau": 0
+ },
+ {
+  "nr": 55852,
+  "ende": "2026-12-18T20:42:26+00:00",
+  "sieger": "Blau",
+  "punkte_rot": 13,
+  "punkte_blau": 30,
+  "dauer_s": 77.2,
+  "verbleibend_rot": 0,
+  "verbleibend_blau": 3
+ },
+ {
+  "nr": 55851,
+  "ende": "2026-12-18T20:40:57+00:00",
+  "sieger": "Blau",
+  "punkte_rot": 6,
+  "punkte_blau": 30,
+  "dauer_s": 56.3,
+  "verbleibend_rot": 0,
+  "verbleibend_blau": 10
+ },
+ {
+  "nr": 55850,
+  "ende": "2026-12-18T20:39:48+00:00",
+  "sieger": "Blau",
+  "punkte_rot": 13,
+  "punkte_blau": 30,
+  "dauer_s": 157.3,
+  "verbleibend_rot": 0,
+  "verbleibend_blau": 3
+ },
+ {
+  "nr": 55849,
+  "ende": "2026-12-18T20:36:59+00:00",
+  "sieger": "Rot",
+  "punkte_rot": 30,
+  "punkte_blau": 10,
+  "dauer_s": 64.3,
+  "verbleibend_rot": 6,
+  "verbleibend_blau": 0
+ },
+ {
+  "nr": 55848,
+  "ende": "2026-12-18T20:35:42+00:00",
+  "sieger": "Blau",
+  "punkte_rot": 15,
+  "punkte_blau": 30,
+  "dauer_s": 185.4,
+  "verbleibend_rot": 0,
+  "verbleibend_blau": 1
+ },
+ {
+  "nr": 55847,
+  "ende": "2026-12-18T20:32:25+00:00",
+  "sieger": "Rot",
+  "punkte_rot": 30,
+  "punkte_blau": 5,
+  "dauer_s": 74.0,
+  "verbleibend_rot": 11,
+  "verbleibend_blau": 0
+ },
+ {
+  "nr": 55846,
+  "ende": "2026-12-18T20:30:59+00:00",
+  "sieger": "Rot",
+  "punkte_rot": 30,
+  "punkte_blau": 15,
+  "dauer_s": 216.9,
+  "verbleibend_rot": 1,
+  "verbleibend_blau": 0
+ },
+ {
+  "nr": 55845,
+  "ende": "2026-12-18T20:27:10+00:00",
+  "sieger": "Blau",
+  "punkte_rot": 10,
+  "punkte_blau": 30,
+  "dauer_s": 81.6,
+  "verbleibend_rot": 0,
+  "verbleibend_blau": 2
+ },
+ {
+  "nr": 55844,
+  "ende": "2026-12-18T20:25:36+00:00",
+  "sieger": "Rot",
+  "punkte_rot": 30,
+  "punkte_blau": 6,
+  "dauer_s": 54.8,
+  "verbleibend_rot": 10,
+  "verbleibend_blau": 0
+ },
+ {
+  "nr": 55843,
+  "ende": "2026-12-18T20:24:28+00:00",
+  "sieger": "Rot",
+  "punkte_rot": 30,
+  "punkte_blau": 13,
+  "dauer_s": 59.2,
+  "verbleibend_rot": 3,
+  "verbleibend_blau": 0
+ },
+ {
+  "nr": 55842,
+  "ende": "2026-12-18T20:23:17+00:00",
+  "sieger": "Blau",
+  "punkte_rot": 10,
+  "punkte_blau": 30,
+  "dauer_s": 70.0,
+  "verbleibend_rot": 0,
+  "verbleibend_blau": 6
+ },
+ {
+  "nr": 55841,
+  "ende": "2026-12-18T20:21:55+00:00",
+  "sieger": "Rot",
+  "punkte_rot": 30,
+  "punkte_blau": 12,
+  "dauer_s": 71.1,
+  "verbleibend_rot": 4,
+  "verbleibend_blau": 0
+ },
+ {
+  "nr": 55840,
+  "ende": "2026-12-18T20:20:32+00:00",
+  "sieger": "Rot",
+  "punkte_rot": 30,
+  "punkte_blau": 7,
+  "dauer_s": 54.3,
+  "verbleibend_rot": 9,
+  "verbleibend_blau": 0
+ },
+ {
+  "nr": 55839,
+  "ende": "2026-12-18T20:19:26+00:00",
+  "sieger": "Blau",
+  "punkte_rot": 10,
+  "punkte_blau": 30,
+  "dauer_s": 55.6,
+  "verbleibend_rot": 0,
+  "verbleibend_blau": 6
+ },
+ {
+  "nr": 55838,
+  "ende": "2026-12-18T20:18:18+00:00",
+  "sieger": "Blau",
+  "punkte_rot": 7,
+  "punkte_blau": 30,
+  "dauer_s": 58.2,
+  "verbleibend_rot": 0,
+  "verbleibend_blau": 9
+ },
+ {
+  "nr": 55837,
+  "ende": "2026-12-18T20:17:07+00:00",
+  "sieger": "Blau",
+  "punkte_rot": 7,
+  "punkte_blau": 30,
+  "dauer_s": 54.8,
+  "verbleibend_rot": 0,
+  "verbleibend_blau": 9
+ },
+ {
+  "nr": 55836,
+  "ende": "2026-12-18T20:16:01+00:00",
+  "sieger": "Blau",
+  "punkte_rot": 11,
+  "punkte_blau": 30,
+  "dauer_s": 67.3,
+  "verbleibend_rot": 0,
+  "verbleibend_blau": 5
+ },
+ {
+  "nr": 55835,
+  "ende": "2026-12-18T20:14:41+00:00",
+  "sieger": "Rot",
+  "punkte_rot": 30,
+  "punkte_blau": 15,
+  "dauer_s": 239.9,
+  "verbleibend_rot": 1,
+  "verbleibend_blau": 0
+ },
+ {
+  "nr": 55834,
+  "ende": "2026-12-18T20:10:29+00:00",
+  "sieger": "Blau",
+  "punkte_rot": 8,
+  "punkte_blau": 30,
+  "dauer_s": 59.6,
   "verbleibend_rot": 0,
   "verbleibend_blau": 8
  }
