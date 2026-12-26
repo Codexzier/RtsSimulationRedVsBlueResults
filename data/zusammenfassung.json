@@ -1,11 +1,11 @@
 {
- "aktualisiert": "2026-12-26T00:05:03+01:00",
+ "aktualisiert": "2026-12-27T00:05:03+01:00",
  "gesamt": {
-  "runden": 61258,
-  "rot": 31252,
-  "blau": 29911,
-  "unentschieden": 95,
-  "dauer_mittel": 101.7
+  "runden": 62001,
+  "rot": 31633,
+  "blau": 30270,
+  "unentschieden": 98,
+  "dauer_mittel": 101.8
  },
  "tage": [
   {
@@ -982,15 +982,15 @@
   },
   {
    "datum": "2026-12-26",
-   "runden": 4,
-   "rot": 1,
-   "blau": 3,
-   "unentschieden": 0,
-   "dauer_min": 48.2,
-   "dauer_max": 82.0,
-   "punkte_rot": 59,
-   "punkte_blau": 103,
-   "dauer_mittel": 64.2
+   "runden": 747,
+   "rot": 382,
+   "blau": 362,
+   "unentschieden": 3,
+   "dauer_min": 38.4,
+   "dauer_max": 900.0,
+   "punkte_rot": 15256,
+   "punkte_blau": 14871,
+   "dauer_mittel": 103.1
   }
  ]
 }
